@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f7f3ec;
+  --color-paper: #ffffff;
+  --color-ink: #1c140c;
+  --color-muted: #5c5146;
+  --color-forest: #2f7a3e;
+  --color-forest-dark: #1f5a2e;
+  --color-gold: #e0a31a;
+  --color-navy: #12344a;
+  --color-line: #eadfce;
+  --color-whatsapp: #25d366;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-news: "Newsreader", ui-serif, Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+  --radius-card: 1.1rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
